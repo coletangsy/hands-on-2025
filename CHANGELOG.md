@@ -11,5 +11,6 @@ history.
 
 ### Documentation
 
+- Added English contribution guidelines, issue and PR templates, and automatic owner assignment for new issues and same-repository PRs. Added a root README with usage and verification steps.
 - Added repository guidance, a notebook architecture overview, and a changelog
   entry point.
