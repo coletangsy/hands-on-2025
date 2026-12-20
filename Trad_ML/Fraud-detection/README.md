@@ -1,28 +1,16 @@
-# Hands-on Practice Repository
+# Credit card fraud detection
 
-This repository contains my hands-on practice notebooks and projects for machine learning and data science.
+Open [fraud_detection.ipynb](fraud_detection.ipynb) to explore transaction
+data and compare random forest and isolation forest models.
 
-## 📁 Repository Structure
+## Run the notebook
 
-```
-hands-on-2025/
-├── Trad_ML/
-│   └── Credit_card/
-│       ├── creditcard.csv
-│       └── fraud_detection.ipynb
-└── README.md
-```
+1. Place your local copy of `creditcard.csv` beside the notebook in
+   `Trad_ML/Fraud-detection/`. The CSV is ignored by Git. The notebook uses
+   `Class` as the label and plots `Time` and `Amount`.
+2. Use a Jupyter kernel with NumPy, pandas, seaborn, Matplotlib, scikit-learn
+   and imbalanced-learn installed.
+3. Start the kernel in this directory and run the cells in order. The load
+   cell reads `pd.read_csv("creditcard.csv")` relative to the working directory.
 
-## 🎯 Current Projects
-
-### Traditional Machine Learning
-- **Credit Card Fraud Detection**: A machine learning hands-on for detecting fraudulent credit card transactions using random forest.
-  - [Revisiting Machine Learning: Back to Fraud Detection](https://www.nicoletangsy.com/article/revisiting-machine-learning-fraud-detection)
-
-## 📝 Note
-
-This repository is primarily for personal practice and learning purposes. The notebooks contain various machine learning experiments and implementations.
-
-## 🔄 Future Updates
-
-More projects and notebooks will be added as I continue my revision journey in machine learning and data science.
+For background, see [Revisiting Machine Learning: Back to Fraud Detection](https://www.nicoletangsy.com/article/revisiting-machine-learning-fraud-detection).
