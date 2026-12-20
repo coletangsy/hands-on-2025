@@ -7,7 +7,7 @@ history.
 
 ### Fixed
 
-- CTR and fraud examples now compute ROC AUC and average precision from continuous scores. Rerun the evaluation cells before comparing results with older label-based reports.
+- CTR and fraud examples now compute ROC AUC and average precision from continuous scores. Both random forest sections reuse `rf`. Keep the same train/test split, rerun the evaluation helper, then run each model’s training, prediction and reporting cells in notebook order, including resampling before the second forest. Recompute older rankings from continuous scores before comparing them.
 - The prep moving average now requires a positive window size and returns only complete windows.
 
 ### Added
