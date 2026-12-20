@@ -5,6 +5,10 @@ history.
 
 ## [Unreleased]
 
+### Fixed
+
+- The prep moving average now requires a positive window size and returns only complete windows.
+
 ### Added
 
 - Added merged same-repository branch cleanup with pre-delete branch checks, an explicit SHA lease, and 22 regression tests.
