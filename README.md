@@ -17,6 +17,8 @@ Check the imports and input paths in your chosen notebook before running cells i
 
 Check notebook JSON with `python -m json.tool Code_Practice/DS_Coding_Test_Practice.ipynb > /dev/null`, substituting the changed notebook path. Run the affected cells when the data and packages are available. Review outputs for sensitive information and run `git diff --check`. Keep credentials, source data and generated exports out of Git.
 
+With NumPy and scikit-learn installed, run `python -B -m unittest discover -s tests` from the repository root to check moving averages and classification reports on synthetic inputs.
+
 See [notebook organization](ARCHITECTURE.md) for input and output boundaries.
 
 ## Repository language
