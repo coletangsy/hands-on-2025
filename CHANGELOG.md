@@ -7,6 +7,7 @@ history.
 
 ### Fixed
 
+- CTR and fraud examples now compute ROC AUC and average precision from continuous scores. Rerun the evaluation cells before comparing results with older label-based reports.
 - The prep moving average now requires a positive window size and returns only complete windows.
 
 ### Added
