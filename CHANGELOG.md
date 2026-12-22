@@ -5,6 +5,10 @@ history.
 
 ## [Unreleased]
 
+### Changed
+
+- Moved owner assignment and merged remote branch cleanup from GitHub Actions to local commands.
+
 ### Fixed
 
 - Corrected the fraud detection notebook directory and documented its local CSV and kernel requirements.
